@@ -1,0 +1,12 @@
+{
+  "name": "ntasks-root",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "bot",
+    "frontend"
+  ],
+  "scripts": {
+    "dev:all": "npm run dev -w backend & npm run dev -w bot & npm run dev -w frontend"
+  }
+}
